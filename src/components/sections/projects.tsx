@@ -10,7 +10,7 @@ export default function Projects() {
 			description:
 				"An open source Karaoke game built with SolidJS, Tauri and oRPC. It uses pitch detection to score your singing.",
 			icon: "/img/tune-perfect.svg",
-			url: "https://github.com/ZerNico/sing",
+			url: "https://github.com/byzeni/tuneperfect",
 		},
 
 		{

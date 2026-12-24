@@ -29,7 +29,7 @@ export const Route = createRootRoute({
 				content: "width=device-width, initial-scale=1",
 			},
 			...seo({
-				title: "Nico Franke",
+				title: "Nina Franke",
 				description: `About me`,
 				image: "/img/og-image.svg",
 			}),
