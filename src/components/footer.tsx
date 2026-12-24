@@ -10,7 +10,7 @@ export default function Footer() {
 		{
 			icon: IconGithub,
 			label: "GitHub",
-			link: "https://github.com/ZerNico",
+			link: "https://github.com/byzeni",
 		},
 		{
 			icon: IconLinkedin,
@@ -31,7 +31,7 @@ export default function Footer() {
 
 	return (
 		<footer className="flex flex-col items-center justify-center gap-4">
-			{year} • Nico Franke
+			{year} • Nina Franke
 			<div className="flex gap-1 text-xl">
 				{socials.map((social) => (
 					<a

@@ -15,7 +15,7 @@ export default function Header() {
 			>
 				<img
 					src="/img/avatar.jpg"
-					alt="A headshot of Nico Franke"
+					alt="A headshot of Nina Franke"
 					width={112}
 					height={112}
 					className="h-14 w-14 rounded-full"
@@ -24,7 +24,7 @@ export default function Header() {
 			<div className="flex-grow" />
 			<div className="flex items-center gap-4">
 				<a
-					href="https://github.com/ZerNico"
+					href="https://github.com/byzeni"
 					target="_blank"
 					rel="noreferrer"
 					aria-label="GitHub"

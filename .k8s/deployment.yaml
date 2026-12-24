@@ -42,7 +42,7 @@ spec:
     spec:
       containers:
         - name: me
-          image: ghcr.io/zernico/me:latest
+          image: ghcr.io/byzeni/me:latest
           ports:
             - containerPort: 3000
           env:
